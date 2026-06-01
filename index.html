@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine & Glow Jewellery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Shine & Glow</div>
+        
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#collection">Collections</a></li>
+                <li><a href="#review">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="https://wa.me/911234567890?text=Hi,%20I%20am%20interested%20in%20your%20jewellery%20collection!" class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> <span>Chat</span>
+            </a>
+            
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <!-- ================================ -->
+     <!-- ======== HERO SECTION ========== -->
+      <!-- =============================== -->
+    <section class="hero-slider-container">
+        <div class="slider-wrapper" id="sliderWrapper">
+            
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1200');">
+                <div class="slide-content">
+                    <h1>Exquisite Gold Collections</h1>
+                    <p>Crafted with pure love and 22K certified gold for your special moments.</p>
+                    <a href="#" class="slider-btn">Explore Gold</a>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=1200');">
+                <div class="slide-content">
+                    <h1>Eternal Diamond Rings</h1>
+                    <p>Shine bright with our handcrafted, timeless diamond solitaire designs.</p>
+                    <a href="#" class="slider-btn">Explore Diamonds</a>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=1200');">
+                <div class="slide-content">
+                    <h1>Royal Silver Jewellery</h1>
+                    <p>Elegant and modern silver ornaments that suit your everyday style.</p>
+                    <a href="#" class="slider-btn">Explore Silver</a>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="slider-arrow prev-arrow" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-arrow next-arrow" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+
+        <div class="slider-dots" id="sliderDots"></div>
+    </section>
+<!-- ================================ -->
+<!-- ======== HERO SECTION END========== -->
+<!-- =============================== -->
+
+
+<!-- ======== about section ========== -->
+<section id="about" class="about-section">
+    
+    <div class="section-title">
+        <h2>About Our Showroom</h2>
+        <p>A legacy of purity, trust, and breathtaking craftsmanship</p>
+    </div>
+
+    <div class="about-container">
+        
+        <div class="about-image-box">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=600" alt="Jewellery Making Craftsmanship">
+            </div>
+            <div class="experience-badge">
+                <h3>30+</h3>
+                <p>Years of Trust</p>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <span class="sub-heading">Our Legacy</span>
+            <h3>Crafting Timeless Elegance Since 1995</h3>
+            <p>Welcome to Shine & Glow Jewellery, where passion meets craftsmanship. For over three decades, we have been creating exquisite, hand-crafted jewellery that celebrates your unique stories and special moments. Our designs are a blend of traditional heritage and modern elegance.</p>
+            
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-award"></i></div>
+                    <div class="feature-text">
+                        <h4>100% Certified</h4>
+                        <p>BIS Hallmarked Gold & IGI Certified Diamonds.</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <div class="feature-text">
+                        <h4>Handcrafted Designs</h4>
+                        <p>Unique pieces made by expert artisans.</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="about-btn">Learn More Our Story</a>
+        </div>
+
+    </div>
+</section>
+    <!-- ======== about section end========== -->
+
+
+       <!-- ================================ -->
+     <!-- ======== categories ========== -->
+      <!-- =============================== -->
+    <section id="collection" class="categories-section">
+        <div class="section-title">
+            <h2>Shop By Category</h2>
+            <p>Explore our exquisite handcrafted collections</p>
+        </div>
+
+        <div class="categories-container">
+            <div class="category-card" onclick="viewCollection('Gold')">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?q=80&w=500" alt="Gold Jewellery">
+                </div>
+                <div class="card-info">
+                    <h3>Gold Collection</h3>
+                    <p>22K & 18K Hallmarked Gold</p>
+                    <span class="view-btn">View Collection <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+
+            <div class="category-card" onclick="viewCollection('Diamond')">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?q=80&w=500" alt="Diamond Jewellery">
+                </div>
+                <div class="card-info">
+                    <h3>Diamond Collection</h3>
+                    <p>Certified Solitaires & Sets</p>
+                    <span class="view-btn">View Collection <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+
+            <div class="category-card" onclick="viewCollection('Silver')">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=500" alt="Silver Jewellery">
+                </div>
+                <div class="card-info">
+                    <h3>Silver Collection</h3>
+                    <p>Sterling 925 Luxury Silver</p>
+                    <span class="view-btn">View Collection <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ================================ -->
+<!-- ======== categories ========== -->
+<!-- =============================== -->
+
+<!-- ========= review section ============ -->
+<section id="review" class="reviews-section">
+    <div class="section-title">
+        <h2>What Our Customers Say</h2>
+        <p>Discover stories of trust and happiness from our lovely clients</p>
+    </div>
+
+    <div class="reviews-slider-container">
+        
+        <div class="reviews-slider-wrapper" id="reviewsWrapper">
+            
+            <div class="review-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p class="review-text">"I ordered my bridal gold choker from Shine & Glow. The craftsmanship is absolutely stunning, and the 22K hallmark guarantee gave me complete peace of mind. Highly recommended!"</p>
+                <div class="reviewer-info">
+                    <div class="reviewer-details">
+                        <h4>Priya Sharma</h4>
+                        <span class="review-date">12 May 2026</span>
+                    </div>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p class="review-text">"Bought a diamond solitaire ring for my wife. The clarity of the diamond is brilliant, and they even provided an IGI certificate. The WhatsApp customer support was very helpful."</p>
+                <div class="reviewer-info">
+                    <div class="reviewer-details">
+                        <h4>Rahul Verma</h4>
+                        <span class="review-date">28 April 2026</span>
+                    </div>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p class="review-text">"Their sterling silver bracelets collection is perfect for daily wear. Elegant designs, lightweight, and very affordable. Will definitely purchasing more jewellery from here."</p>
+                <div class="reviewer-info">
+                    <div class="reviewer-details">
+                        <h4>Anjali Desai</h4>
+                        <span class="review-date">05 February 2026</span>
+                    </div>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p class="review-text">"Excellent custom design service! I gave them an old gold necklace design photo on WhatsApp, and they recreated it exactly with modern diamond finishing. Overjoyed!"</p>
+                <div class="reviewer-info">
+                    <div class="reviewer-details">
+                        <h4>Megha Mehta</h4>
+                        <span class="review-date">18 January 2026</span>
+                    </div>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+</section>
+<!-- ========= review section end ============ -->
+
+<!-- ==========================================================================
+     8. CONTACT US & LOCATION SECTION START (MAP + FORM - NO IMAGE)
+     ========================================================================== -->
+<section id="contact" class="contact-section">
+    
+    <!-- Section Main Title Heading -->
+    <div class="section-title">
+        <h2>Visit Our Showroom & Contact Us</h2>
+        <p>Locate us easily on map or send us an enquiry directly</p>
+    </div>
+
+    <!-- Main Flex-Grid Wrapper Box (PC me side-by-side) -->
+    <div class="contact-container">
+        
+        <!-- ==========================================
+             LEFT SIDE: LIVE LOCATION MAP & ADDRESS CARD
+             ========================================== -->
+        <div class="contact-info-block">
+            
+            <!-- Google Maps Live Embed Code (100% Responsive) -->
+            <div class="contact-map-wrapper">
+                <!-- Aap is iframe src me apne real shop ka google maps embedded link daal sakte hain -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.712613944686!2d75.8203535761895!3d26.912580559938805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db140723cf75f%3A0x6bda1d03bb63cb5c!2sJohri%20Bazar%2C%20Jaipur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1717200000000!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <!-- Address and Call Details List Card -->
+            <div class="info-details-list">
+                
+                <!-- Address Item -->
+                <div class="info-detail-item">
+                    <div class="info-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-detail-text">
+                        <h4>Our Showroom</h4>
+                        <p>123, Luxury Jewel Palace, Johari Bazaar, Jaipur, India</p>
+                    </div>
+                </div>
+
+                <!-- Phone Item -->
+                <div class="info-detail-item">
+                    <div class="info-detail-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-detail-text">
+                        <h4>Call / WhatsApp</h4>
+                        <p>+91 91234 56789</p>
+                    </div>
+                </div>
+
+                <!-- Email Item -->
+                <div class="info-detail-item">
+                    <div class="info-detail-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-detail-text">
+                        <h4>Email Us</h4>
+                        <p>support@shineandglowjewels.com</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ==========================================
+             RIGHT SIDE: INTERACTIVE ENQUIRY FORM BLOCK
+             ========================================== -->
+        <div class="contact-form-block">
+            <h3>Send Us A Message</h3>
+            
+            <form id="jewelleryContactForm" onsubmit="handleContactSubmit(event)">
+                
+                <div class="contact-form-group">
+                    <label for="contactName">Your Full Name</label>
+                    <input type="text" id="contactName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="contact-form-group">
+                    <label for="contactPhone">Mobile Number</label>
+                    <input type="tel" id="contactPhone" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="contact-form-group">
+                    <label for="jewelInterest">What are you looking for?</label>
+                    <select id="jewelInterest" required>
+                        <option value="" disabled selected>Select Category</option>
+                        <option value="Gold Collection">Gold Jewellery</option>
+                        <option value="Diamond Solitaire">Diamond Jewellery</option>
+                        <option value="Silver Ornaments">Silver Ornaments</option>
+                        <option value="Custom Order">Custom Design Request</option>
+                    </select>
+                </div>
+
+                <div class="contact-form-group">
+                    <label for="contactMessage">Your Message / Requirements</label>
+                    <textarea id="contactMessage" rows="5" placeholder="Write your specific requirements here..." required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-btn">
+                    <i class="fas fa-paper-plane"></i> Submit Your Enquiry
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+<!-- !!! CONTACT US & LOCATION SECTION END !!! -->
+
+<footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-column brand-info">
+            <div class="footer-3d-logo">
+                <a href="#">Shine & Glow</a>
+            </div>
+            <p class="brand-tagline">Crafting timeless elegance and delivering 100% certified pure joy since 1995.</p>
+            <div class="footer-social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-chevron-right"></i> About Our Legacy</a></li>
+                <li><a href="#collection"><i class="fas fa-chevron-right"></i> Our Collections</a></li>
+                <li><a href="#review"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column footer-links">
+            <h3>Our Categories</h3>
+            <ul>
+                <li><a href="#collection"><i class="fas fa-chevron-right"></i> Gold Collection</a></li>
+                <li><a href="#collection"><i class="fas fa-chevron-right"></i> Diamond Solitaires</a></li>
+                <li><a href="#collection"><i class="fas fa-chevron-right"></i> Sterling Silver 925</a></li>
+                <li><a href="#collection"><i class="fas fa-chevron-right"></i> Custom Designs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column business-hours">
+            <h3>Showroom Timings</h3>
+            <p><i class="far fa-clock"></i> Mon - Sat: 10:30 AM - 8:30 PM</p>
+            <p><i class="far fa-calendar-times"></i> Sunday: Closed</p>
+            <div class="footer-trust-badge">
+                <i class="fas fa-shield-alt"></i> 100% Insured Shipping
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom-bar">
+        <p>
+            &copy; 2026 Shine & Glow Jewellery. All Rights Reserved. | 
+            Designed & Developed by 
+            <!-- Aapki company shadow15.in ka official dynamic secure link -->
+            <a href="https://shadow15.in" target="_blank" class="company-credit-link">
+                Shadow15
+            </a>
+        </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
